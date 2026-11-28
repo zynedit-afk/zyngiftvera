@@ -1,0 +1,28 @@
+{
+  "name": "zyngiftvera",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ZynGiftvera \u2014 a premium digital gifting studio with five interactive gift experiences, Razorpay checkout and shareable gift links.",
+  "scripts": {
+    "dev": "tsx scripts/dev.ts",
+    "build": "tsx scripts/build.ts",
+    "start": "NODE_ENV=production tsx scripts/dev.ts --no-build",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx scripts/test-payments.ts"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "esbuild": "^0.25.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
